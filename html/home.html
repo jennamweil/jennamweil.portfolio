@@ -7,15 +7,17 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/home.css">
-  <title>Home</title>
+  <title>Jenna Weil</title>
 </head>
 
 <body>
   <header>
     <nav class="site-nav" aria-label="Main navigation">
-      <a class="site-name" href="home.html">Jenna Weil</a>
+      <a class="site-name" href="home.html">
+        <span class="site-name-main">Jenna Weil</span>
+        <span class="site-name-role">Copywriter</span>
+      </a>
       <div class="nav-links">
-        <a href="home.html" aria-current="page">Home</a>
         <a href="work.html">Work</a>
         <a href="about.html">About</a>
         <a href="contact.html">Contact</a>
@@ -24,16 +26,26 @@
   </header>
 
   <main class="home-content">
-    <section class="project-grid" aria-label="Project placeholders">
-      <div class="project-card">
-        <img class="project-preview" src="../media/nkdCheetos.png" alt="Cheetos and Simply NKD logos">
-      </div>
-      <div class="project-card"></div>
-      <div class="project-card"></div>
-      <div class="project-card"></div>
-      <div class="project-card"></div>
-      <div class="project-card"></div>
+    <section class="project-grid" aria-label="Projects">
+      <a class="project-card" href="nkdCheetos.html" aria-label="View NKD Cheetos project">
+        <span>NKD Cheetos</span>
+      </a>
+      <a class="project-card" href="brick.html" aria-label="View Brick project">
+        <span>Brick</span>
+      </a>
+      <a class="project-card" href="cesar.html" aria-label="View Cesar project">
+        <span>Cesar</span>
+      </a>
     </section>
   </main>
+  <footer class="site-footer">
+    <div class="footer-content">
+      <span class="footer-name">Jenna Weil</span>
+      <div class="footer-contact">
+        <a href="tel:+18477784072">(847) 778-4072</a>
+        <a href="mailto:jennamweil@gmail.com">jennamweil@gmail.com</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

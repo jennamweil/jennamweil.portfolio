@@ -1,0 +1,148 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  margin: 0;
+  background-color: #F0F6F6;
+  color: #041444;
+  font-family: "Playfair Display", serif;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem 3rem;
+  background-color: #F0F6F6;
+  border-bottom: 1px solid #d5e3eb;
+}
+
+.site-name,
+.nav-links a {
+  color: #041444;
+  text-decoration: none;
+}
+
+.site-name {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+
+.site-name-main {
+  font-size: 3rem;
+  font-weight: 600;
+}
+
+.site-name-role {
+  margin-top: 0.25rem;
+  margin-left: 7rem;
+  font-size: 1.125rem;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.nav-links a {
+  font-size: 0.9375rem;
+}
+
+.nav-links a:hover,
+.nav-links a[aria-current="page"],
+.nav-links a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 0.25rem;
+}
+
+.project-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  align-items: stretch;
+  padding: 0 0 3rem;
+}
+
+.project-section {
+  display: flex;
+  flex: 1;
+  align-items: flex-start;
+  padding: 20px 3rem 0;
+}
+
+.project-section h2 {
+  margin: 0;
+  color: #041444;
+  font-size: 2rem;
+}
+
+.project-content hr {
+  width: 100%;
+  margin: 0;
+  border: 0;
+  border-top: 1px solid #d5e3eb;
+}
+
+.site-footer {
+  display: flex;
+  height: 120px;
+  flex: 0 0 120px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #041444;
+  color: #fff;
+  font-size: 1.25rem;
+}
+
+.footer-content {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 0 3rem;
+}
+
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  margin-left: auto;
+  line-height: 1.35;
+}
+
+.site-footer a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@media (max-width: 600px) {
+  .site-nav {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1.25rem;
+    padding: 1.25rem;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    gap: 1rem 1.5rem;
+  }
+
+  .project-content {
+    padding-bottom: 2rem;
+  }
+
+  .project-section {
+    padding: 20px 1.25rem 0;
+  }
+
+  .footer-content {
+    padding: 0 1.25rem;
+  }
+}

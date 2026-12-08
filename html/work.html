@@ -12,9 +12,11 @@
 <body>
   <header>
     <nav class="site-nav" aria-label="Main navigation">
-      <a class="site-name" href="home.html">Jenna Weil</a>
+      <a class="site-name" href="home.html">
+        <span class="site-name-main">Jenna Weil</span>
+        <span class="site-name-role">Copywriter</span>
+      </a>
       <div class="nav-links">
-        <a href="home.html">Home</a>
         <a href="work.html" aria-current="page">Work</a>
         <a href="about.html">About</a>
         <a href="contact.html">Contact</a>
@@ -23,15 +25,25 @@
   </header>
   <main class="work-content">
     <section class="project-grid" aria-label="Projects">
-      <div class="project-card">
-        <img class="project-preview" src="../media/nkdCheetos.png" alt="Cheetos and Simply NKD logos">
-      </div>
-      <div class="project-card"></div>
-      <div class="project-card"></div>
-      <div class="project-card"></div>
-      <div class="project-card"></div>
-      <div class="project-card"></div>
+      <a class="project-card project-card-link" href="nkdCheetos.html" aria-label="View NKD Cheetos project">
+        <span>NKD Cheetos</span>
+      </a>
+      <a class="project-card project-card-link" href="brick.html" aria-label="View Brick project">
+        <span>Brick</span>
+      </a>
+      <a class="project-card project-card-link" href="cesar.html" aria-label="View Cesar project">
+        <span>Cesar</span>
+      </a>
     </section>
   </main>
+  <footer class="site-footer">
+    <div class="footer-content">
+      <span class="footer-name">Jenna Weil</span>
+      <div class="footer-contact">
+        <a href="tel:+18477784072">(847) 778-4072</a>
+        <a href="mailto:jennamweil@gmail.com">jennamweil@gmail.com</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
