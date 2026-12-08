@@ -164,6 +164,19 @@ body {
   height: auto;
 }
 
+.case-study-section {
+  flex-direction: column;
+  padding-bottom: 3rem;
+}
+
+.case-study-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 1rem;
+  background: #000;
+}
+
 .project-content hr {
   width: 100%;
   margin: 0;
