@@ -82,6 +82,18 @@ body {
   font-size: 2rem;
 }
 
+.concept-board-section {
+  flex-direction: column;
+  padding-bottom: 3rem;
+}
+
+.concept-board-section img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 1rem;
+}
+
 .out-of-home-section {
   flex-direction: column;
   padding-bottom: 3rem;
