@@ -82,11 +82,86 @@ body {
   font-size: 2rem;
 }
 
+.concept-board-section {
+  flex-direction: column;
+  padding-bottom: 3rem;
+}
+
+.concept-board-section img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 1rem;
+}
+
+.out-of-home-section {
+  flex-direction: column;
+  padding-bottom: 3rem;
+}
+
+.out-of-home-ads {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.out-of-home-ads img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.billboard-section {
+  flex-direction: column;
+  padding-bottom: 3rem;
+}
+
+.billboard-section img {
+  display: block;
+  align-self: center;
+  width: 100%;
+  height: auto;
+  margin-top: 1rem;
+}
+
+.activation-section {
+  flex-direction: column;
+  padding-bottom: 3rem;
+}
+
+.activation-section img {
+  display: block;
+  align-self: center;
+  width: 50%;
+  height: auto;
+  margin-top: 1rem;
+}
+
 .project-content hr {
   width: 100%;
   margin: 0;
   border: 0;
   border-top: 1px solid #d5e3eb;
+}
+
+.project-navigation {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 20px 3rem 0;
+}
+
+.project-navigation a {
+  color: #041444;
+  text-decoration: none;
+}
+
+.project-navigation a:hover,
+.project-navigation a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 0.25rem;
 }
 
 .site-footer {
@@ -139,6 +214,10 @@ body {
   }
 
   .project-section {
+    padding: 20px 1.25rem 0;
+  }
+
+  .project-navigation {
     padding: 20px 1.25rem 0;
   }
 
