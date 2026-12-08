@@ -145,6 +145,25 @@ body {
   height: auto;
 }
 
+.social-section {
+  flex-direction: column;
+  padding-bottom: 3rem;
+}
+
+.social-images {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.social-images img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .project-content hr {
   width: 100%;
   margin: 0;
